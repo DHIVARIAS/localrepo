@@ -1,0 +1,321 @@
+*{
+    margin:0;
+    font-family:Arial;
+    border:border-box;
+}
+.border{
+    border: 2px solid transparent;
+}
+.border:hover{
+    border: 2px solid white;
+}
+.bold-font{
+    font-weight: bold;
+}
+/*Whole navbar*/
+#navbar{
+    display:flex;
+    justify-content: space-evenly;
+    background-color:#0f1111;
+    color:white;
+    height:60px;
+    align-items: center;
+}
+/* box1 */
+.amazonlogo{
+    height:50px;
+}
+/* box 2 location  */
+#loc-address1{
+    color:#cccccc;
+    font-size:0.6rem;
+    padding-left: 18px;
+}
+#loc-address2{
+    font-size:0.9rem;
+}
+/* box 3 search bar */
+.searchbar{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#f08804;
+    border:none;
+    display:flex;
+    height:40px;
+    border-radius:3px;
+    width:535px;
+}
+#search-select{
+    background-color:#cccccc;
+    height:40px;
+    width:60px;
+    text-align: center;
+    border:none;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+}
+#inputbox{
+    height:38px;
+    width:100%;
+    border:none;
+}
+#magnifybutton{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:60px;
+    width:60px;
+}
+/* box 4 language selector */
+#lang{
+    background-color: #0f1111;
+    color:white;
+    border:none;
+}
+/* box 5 account and sign in */
+#signin{
+    padding-left: 4px;;
+    font-size:0.6rem;
+}
+#account{
+    font-size:0.8rem;
+    border:none;
+    background-color: #0f1111;
+    color:white;
+}
+/* box 6 order and returns */
+#returns{
+    font-size:0.6rem;
+}
+#orders{
+    font-size:0.8rem;
+}
+
+/* box 7 cart */
+
+#cart i {
+    font-size:25px;
+}
+
+/* services section */
+
+#services{
+    height: 39px;
+    background-color: #232f3e;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color:#ffffff;
+}
+#icon-all{
+    margin-left: 10px;
+    width:40px;
+}
+#service-category{
+    display:flex;
+    width:95%;
+    justify-content: space-evenly;
+}
+#freshdrop , #primedrop{
+    border: none;
+    background-color: #232f3e;
+    color:#ffffff;
+}
+
+/* hero section */
+
+.hero-section{
+    background-image:url(/photos/festive\ banner.jpg);
+    background-size:cover;
+    height: 270px;
+    display:flex;
+}
+#left-slide{
+    position:absolute;
+    top:190px;
+    font-size:50px;
+}
+#right-slide{
+    position:absolute;
+    right:0px;
+    top:190px;
+    font-size:50px;
+}
+.banner-line{
+    display:flex;
+    justify-content: center;
+    width:100%;
+    text-align: center;
+    height:20px;
+    position: relative;
+    top:235px;
+    color:#0f1111;
+}
+#center-line{
+    width: 75%;
+    text-align: center;
+    background-color: #ffffff;
+    color:#0f1111;
+    border: transparent;
+}
+#center-line:hover{
+    border: 2px solid #f08804;
+}
+a{
+    text-decoration: none;
+}
+
+/* section 3 category boxes */
+
+.cat-box1{
+    display:flex;
+    background-color: #f04704;
+    justify-content: space-evenly;
+    font-size: 1.2rem;
+    font-weight: 700;
+    height: 480px;
+}
+#box1 , #box2 , #box3 , #box4{
+    display:flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    height: 420px;
+    width: 290px;
+    background-color: #ffffff;
+    padding: 5px 15px 5px 15px;
+}
+#b1img{
+    height:270px;
+    background-image:url(/photos/elect\ and\ asse.jpg);
+    background-position: center;
+}
+.boxfooter{
+    font-size:0.7rem;
+    color:rgb(73, 150, 195);
+}
+#b2img , #b3img{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+#b2img-a , #b2img-b , #b3img-a , #b3img-b{
+    display:flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    height:270px;
+    width:120px;
+}
+#b2img-a1 , #b2img-a2 , #b2img-b1 , #b2img-b2 , #b3img-a1 , #b3img-a2 , #b3img-b1 , #b3img-b2 {
+    height:102px;
+    background-position: center;
+}
+
+#b2img-a1
+{
+    background-image:url(/photos/kitchen.jpg);
+}
+#b2img-a2
+{
+    background-image:url(/photos/furniture.jpg);
+}
+#b2img-b1{
+    background-image: url(/photos/home\ decor.jpg);
+}
+#b2img-b2{
+    background-image: url(/photos/home\ improvement.jpg);
+}
+.box-footer-small{
+    font-size:0.7rem;
+    font-weight: 300;
+}
+
+#b3img-a1
+{
+    background-image:url(/photos/washing\ machines.jpg);
+}
+#b3img-a2
+{
+    background-image:url(/photos/air\ conditioners.jpg);
+}
+#b3img-b1{
+    background-image: url(/photos/refrigerators.jpg);
+}
+#b3img-b2{
+    background-image: url(/photos/chimneys.jpg);
+}
+
+#b4img{
+    height:270px;
+    background-image:url(/photos/rc\ cars.jpg);
+    background-position: center;
+}
+
+/* footer section  */
+
+/* back to top */
+#back-to-top{
+    background-color: #40556f;
+    color:white;
+    height:45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.8rem;
+}
+#foot-info{
+    height: 400px;
+    background-color: #232f3e;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+/* info section */
+#info1 , #info2 , #info3 , #info4{
+    margin-top:50px;
+    font-size: 0.6rem;
+    color:white;
+    width:150px;
+}
+.info-head{
+    font-weight:450;
+}
+.info-para{
+    color:#cccccc;
+    font-size:0.8rem;
+    margin:10px 0px 10px 0px;
+    display:flex;
+    flex-direction: column;
+}
+.info-para a {
+    margin:5px 0px 5px 0px;
+}
+.info-bottom{
+    height:90px;
+    background-color: #1f2f44;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+#amalogo{
+    height: 50px;
+    width: 150px;
+    background-image: url(/photos/amazonlogo.png);
+    background-size:  cover;
+}
+.foot-panel{
+    font-size: 0.7rem;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #0f1111;
+    color:white;
+    height: 50px;
+}
+.foot-panel a {
+    margin-left:5px;
+    margin-right:5px;
+}
